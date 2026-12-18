@@ -1,4 +1,4 @@
-# BrainWave--2.0
+# BrainWave 2.0
 
 # NeuroMed: Closing the Oncology Gap 
 **Track:** brAInwave 2.0 OpenInnovation Track
